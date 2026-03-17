@@ -1,0 +1,8 @@
+{
+  "name": "daily-compliments",
+  "description": "A plugin that gives you a compliment every day and tells you today's date",
+  "version": "1.0.0",
+  "author": {
+    "name": "kvenkatrajan"
+  }
+}
